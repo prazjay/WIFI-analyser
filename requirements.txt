@@ -1,0 +1,5 @@
+pywifi
+matplotlib
+comtypes
+streamlit
+pandas
